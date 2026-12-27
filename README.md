@@ -1,8 +1,8 @@
 # Hi, I'm Emmanuel
 
-**Business Analyst Intern at Fortress Real Estate Investments, moving into data engineering.**
+**IT Manager at Fortress Real Estate Investments, with a focus on data engineering and automation.**
 
-At work I focus on feature enhancements to Fortress's internal application, gathering requirements and leading user acceptance testing for current and upcoming features. I also work on automating the budget process and key Power BI reports. In my own projects I build the pipelines behind that kind of reporting: ingestion, validation, modelling and the checks that keep the data reliable.
+Before this role I spent two years as a Business Analyst working with software developers and data teams on Fortress's internal application, gathering requirements and leading user acceptance testing for feature enhancements. I also worked on automating the budget process and key Power BI reports. In my own projects I build the pipelines behind that kind of reporting: ingestion, validation, modelling and the checks that keep the data reliable.
 
 **[Portfolio](https://emmanuel-esplin.github.io)** · **[Printable CV](https://emmanuel-esplin.github.io/cv)**
 
@@ -70,4 +70,4 @@ An end-to-end batch pipeline that takes 11.2M NYC taxi records from raw files to
 
 ## Connect
 
-I'm open to junior data engineering, data analyst and BI roles. See my [portfolio](https://emmanuel-esplin.github.io), or open an issue on any of my projects.
+See my [portfolio](https://emmanuel-esplin.github.io) or email me at [Emmanuelesplin@yahoo.com](mailto:Emmanuelesplin@yahoo.com).
